@@ -56,7 +56,7 @@
 | **[Grok](https://grok.com/)** | xAI（SpaceX 旗下）出品，主打实时信息 |
 | **[Perplexity](https://www.perplexity.ai/)** | AI 搜索引擎，回答自动附来源 |
 | **[秘塔 AI 搜索](https://metaso.cn/)** | 国产无广告 AI 搜索，自动生成大纲与来源 |
-| **[Microsoft Copilot](https://copilot.microsoft.com/)** | 微软整合 Office 生态的 AI 助手 |
+| **[Microsoft Copilot](https://copilot.com/)** | 微软整合 Office 生态的 AI 助手 |
 
 ### 🎨 图像生成
 
@@ -77,7 +77,7 @@
 
 | 工具 | 简介 |
 |------|------|
-| **[Google Flow（Veo）](https://flow.google/)** | Google 视频生成与镜头编辑，集成 Veo 3.1、Gemini Omni 与 Nano Banana |
+| **[Google Flow（Veo）](https://flow.google.com/)** | Google 视频生成与镜头编辑，集成 Veo 3.1、Gemini Omni 与 Nano Banana |
 | **[可灵 Kling](https://klingai.com/)** | 快手出品，Kling 4.0 支持 30 秒原生音频视频 |
 | **[即梦 AI · Seedance](https://dreamina.capcut.com/)** | 字节跳动 Seedance 2.5，多参考、长镜头 |
 | **[通义万相 HappyWan](https://tongyi.aliyun.com/wan/)** | 阿里 12 月新模型，单次最长 45 秒带原生音频 |
@@ -85,7 +85,7 @@
 | **[Runway](https://runway.com/)** | Gen-4.5 生成 + Aleph 2.0 视频编辑 |
 | **[Vidu](https://www.vidu.cn/)** | 生数科技出品，多参考主体一致 |
 | **[PixVerse](https://pixverse.ai/)** | 高性价比短视频生成，社区活跃 |
-| **[HeyGen](https://heygen.com/)** | 数字人口播与多语言视频翻译 |
+| **[HeyGen](https://www.heygen.com/)** | 数字人口播与多语言视频翻译 |
 | **[Luma AI](https://lumalabs.ai/)** | Ray 3.2 视频生成 + 制作 Agent |
 
 ### 💻 AI 编程
