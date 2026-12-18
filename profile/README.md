@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/131574860?v=4" width="120" alt="dao-ai" />
-
-# 道智 · dao-ai
+<h1 align="center"><img src="https://avatars.githubusercontent.com/u/131574860?v=4" width="36" height="36" alt="dao-ai" align="absmiddle" />&nbsp;道智 · dao-ai</h1>
 
 **道生 AI，AI 生道**
 
