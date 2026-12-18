@@ -8,7 +8,7 @@
 
 道在自然，智遵原性 —— 一个专注 AI 实践的中文开源组织
 
-[![Repositories](https://img.shields.io/badge/Repos-24-181717?logo=github)](https://github.com/orgs/dao-ai/repositories)
+[![Repositories](https://img.shields.io/badge/Repos-20-181717?logo=github)](https://github.com/orgs/dao-ai/repositories)
 [![AI 工具导航](https://img.shields.io/badge/AI%20工具导航-持续更新-2ea44f)](#-ai-工具导航)
 
 </div>
@@ -28,10 +28,8 @@
 | **[drama](https://github.com/dao-ai/drama)** · 漫剧工坊 | 竖屏漫剧从立项到分发的完整生产流程教学站，附计算与报价工具 | [🌐](https://dao-ai.github.io/drama/) |
 | **[hermes-learning](https://github.com/dao-ai/hermes-learning)** · Hermes 学习路线 | 6 个阶段，从安装第一行命令到写插件、贡献代码 | [🌐](https://dao-ai.github.io/hermes-learning/) |
 | **[DeepSeek-TUI-Learning](https://github.com/dao-ai/DeepSeek-TUI-Learning)** · DeepSeek TUI 学习路径 | 5 个阶段、21 个实践练习，全程由大模型对话生成、零人工编码 | [🌐](https://dao-ai.github.io/DeepSeek-TUI-Learning/) |
-| **[ai-bounty](https://github.com/dao-ai/ai-bounty)** · AI 悬赏 | AI 需求交易市场：发布需求、接单交付、互评，7 大分类 | [🌐](https://ai-bounties.vercel.app/) |
 | **[cdp-browser](https://github.com/dao-ai/cdp-browser)** | 基于 Chrome DevTools Protocol 的反检测浏览器自动化库，零 Playwright / Puppeteer 依赖，带人类化操作层 | — |
 | **[dashscope](https://github.com/dao-ai/dashscope)** | 阿里云 DashScope 的 Node.js 客户端（⭐ 5） | — |
-| **[wellness](https://github.com/dao-ai/wellness)** · 大健康 | 中医养生短视频知识库：热榜抓取、爆款采集、脚本/图文生成、合规检查 | 开发中 |
 | **[ai-bike](https://github.com/dao-ai/ai-bike)** / **[e-scooter](https://github.com/dao-ai/e-scooter)** | 自行车知识库（Markdown 驱动）/ 电摩情报站（车型参数、资讯、对比） | [🌐](https://dao-ai.github.io/ai-bike/) · [🌐](https://dao-ai.github.io/e-scooter/) |
 
 <sub>早期实验项目：<a href="https://github.com/dao-ai/ren">ren</a>（"写个啥都能干的人"）、<a href="https://github.com/dao-ai/deeplearning">deeplearning</a>（AI 学习站）、<a href="https://github.com/dao-ai/pydantic-docs">pydantic-docs</a>；其余 Fork 仅作学习参考，不在此列出。</sub>
